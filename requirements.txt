@@ -1,0 +1,11 @@
+torch
+torchvision
+pillow
+fastapi
+uvicorn
+numpy
+matplotlib
+tqdm
+scikit-image
+opencv-python
+lmdb
